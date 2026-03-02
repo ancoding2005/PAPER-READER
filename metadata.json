@@ -1,0 +1,5 @@
+{
+  "name": "Bilingual Paper Reader",
+  "description": "A sophisticated scientific paper reader with side-by-side English-Vietnamese translation, word-level TTS highlighting, and an integrated interactive dictionary.",
+  "requestFramePermissions": []
+}
